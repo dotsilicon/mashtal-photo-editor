@@ -46,9 +46,9 @@ The application supports demo mode for evaluation. In demo mode, exported artwor
 Official page:  
 https://dotsilicon.com/apps/mashtal-photo-editor
 
-## Company
+## Developer
 
-Developed by [Rashidul Hasan](https://www.dotsilicon.com)
+Developed by [Rashidul Hasan](https://fb.com/forbidden.empire)
 
 ## License
 
