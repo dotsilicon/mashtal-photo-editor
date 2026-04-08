@@ -54,3 +54,6 @@ Developed by [Rashidul Hasan](https://fb.com/forbidden.empire)
 
 All rights reserved.  
 Copyright © 2026 Dotsilicon Limited.
+
+## Download
+[https://github.com/dotsilicon/mashtal-photo-editor/releases]
